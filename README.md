@@ -1,10 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Mon Jul  7 17:36:49 2025
-
-@author: Rubby
-"""
-
 # Connecticut Real Estate Analysis
 
 ## Project Overview
